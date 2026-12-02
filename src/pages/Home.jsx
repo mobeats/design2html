@@ -11,7 +11,7 @@ export default function Home() {
   return (
     <div className="mx-auto max-w-[1240px] px-6">
       <nav className="flex h-[76px] items-center justify-between border-b border-border">
-        <a href="/" className="text-[21px] font-black tracking-[-0.06em]">Design<span className="text-primary">2</span>html.de</a>
+        <a href={import.meta.env.BASE_URL} className="text-[21px] font-black tracking-[-0.06em]">Design<span className="text-primary">2</span>html.de</a>
         <span className="rounded-full border border-border px-3.5 py-2 text-[13px]">KI Design → HTML/CSS</span>
       </nav>
 
